@@ -289,6 +289,7 @@ tests/Feature/ tests/Unit/ tests/Fixtures/ # Pest; PhaseNAcceptanceTest covers e
 
 | File | What it contains |
 |---|---|
+| `docs/OWNER_HANDBOOK.md` | Owner guide (Hinglish): run, change, push and deploy the project without Claude Code |
 | `CLAUDE.md` | Rules for the AI developer |
 | `docs/DAIRY_ERP_SPEC.md` | Full specification (tables, rules, phases) |
 | `docs/PROGRESS.md` | Phase-wise checklist and work log |
